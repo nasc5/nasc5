@@ -23,6 +23,15 @@ Four complementary projects demonstrate an end-to-end workflow: acquiring public
 | [RegulaDocs — Regulatory Document Intelligence](https://github.com/nasc5/reguladocs-document-intelligence) | PDF processing, evidence retrieval, hybrid ranking, citation evaluation and document traceability. |
 | [EnergiaAssist — Python Agents](https://github.com/nasc5/energiaassist-python-agents) | Tool-using agent architecture, orchestration, deterministic evaluation, evidence fidelity and safety testing. |
 
+### Live demonstrations — GitHub Pages
+
+- [GridFlow — ANEEL data observatory](https://nasc5.github.io/gridflow-aneel-data-platform/)
+- [SolarScope — statistical modeling lab](https://nasc5.github.io/solarscope-statistical-modeling/)
+- [RegulaDocs — document intelligence demo](https://nasc5.github.io/reguladocs-document-intelligence/)
+- [EnergiaAssist — interactive energy assistant demo](https://nasc5.github.io/energiaassist-python-agents/)
+
+These are free static demonstrations. They do not imply that the projects' FastAPI backends, databases or workers are hosted as production services.
+
 ### Evidence and reproducibility
 
 - [GridFlow real-data baseline — December 2026](https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/docs/real-data-baseline-2026-12.md)
