@@ -9,6 +9,8 @@ Statistician with applied experience in energy-sector analytics, statistical mod
 ### 1. GridFlow — Data engineering and energy analytics
 Repository: https://github.com/nasc5/gridflow-aneel-data-platform
 
+**Live static demo:** https://nasc5.github.io/gridflow-aneel-data-platform/
+
 **Problem:** public distributed-generation datasets are large, heterogeneous and require reliable ingestion, validation and provenance before analysis.
 
 **Demonstrated capabilities**
@@ -27,6 +29,8 @@ Repository: https://github.com/nasc5/gridflow-aneel-data-platform
 ### 2. SolarScope — Statistical modeling and validation
 Repository: https://github.com/nasc5/solarscope-statistical-modeling
 
+**Live static demo:** https://nasc5.github.io/solarscope-statistical-modeling/
+
 **Problem:** energy datasets require time-aware validation, transparent baselines and uncertainty assessment to avoid misleading model comparisons.
 
 **Demonstrated capabilities**
@@ -40,6 +44,8 @@ Repository: https://github.com/nasc5/solarscope-statistical-modeling
 
 ### 3. RegulaDocs — Document intelligence and evidence retrieval
 Repository: https://github.com/nasc5/reguladocs-document-intelligence
+
+**Live static demo:** https://nasc5.github.io/reguladocs-document-intelligence/
 
 **Problem:** regulatory analysis requires document-level traceability, page-aware evidence and explicit treatment of uncertainty and conflicting versions.
 
@@ -55,6 +61,8 @@ Repository: https://github.com/nasc5/reguladocs-document-intelligence
 ### 4. EnergiaAssist — Python agents, APIs and evaluation
 Repository: https://github.com/nasc5/energiaassist-python-agents
 
+**Live static demo:** https://nasc5.github.io/energiaassist-python-agents/
+
 **Problem:** assistants that use tools need bounded orchestration, evidence-aware behavior and measurable safety properties.
 
 **Demonstrated capabilities**
@@ -65,6 +73,10 @@ Repository: https://github.com/nasc5/energiaassist-python-agents
 - Red-team fixtures and security-oriented regression tests.
 
 **Important boundary:** deterministic and synthetic benchmarks do not establish real-world LLM quality or production safety. External model/API integrations are optional and are not required for the offline evaluation suite.
+
+## Demonstration deployment
+
+The four live links above are free static GitHub Pages demonstrations. They showcase browser-side interactions and selected project evidence; they do not represent hosted FastAPI backends, databases, workers or production services. No paid hosting, API or cloud infrastructure is required for these static pages.
 
 ## Engineering and quality practices
 
