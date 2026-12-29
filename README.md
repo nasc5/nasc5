@@ -1,40 +1,48 @@
 # Teresa Nascimento
 
-**Statistician | Data Analytics | Statistical Modeling | Python Automation | Data Engineering**
+**Statistician | Data Analytics & Engineering | Statistical Modeling | Python Automation | Energy Analytics**
 
-I am a Statistician with experience turning complex data into reliable analysis, automation and decision-support solutions. My work combines statistical methods, Python development, data workflows and energy-sector knowledge.
+I build reproducible data products and statistical solutions that transform complex datasets into reliable evidence for decision-making. My work combines a degree in Statistics from the Federal University of Paraíba (UFPB), applied statistical analysis, Python automation, data engineering and experience with the Brazilian electricity sector.
 
-## Focus areas
+## Core competencies
 
-- **Data analytics & BI:** analytical reporting, dashboards, KPI design and business intelligence.
-- **Statistical modeling:** exploratory analysis, inference, regression, classification, clustering, survival analysis and model validation.
-- **Python & automation:** data collection, ETL, APIs, process automation and analytical applications.
-- **Data engineering:** relational databases, data architecture, pipelines and cloud-based workflows.
-- **Energy analytics:** electricity consumption, tariffs, demand, distributed generation and energy-market analysis.
+- **Statistics & machine learning:** exploratory analysis, statistical inference, regression, classification, clustering, survival analysis, forecasting, model comparison and uncertainty assessment.
+- **Data engineering & analytics:** ETL pipelines, data quality, SQL, relational databases, data provenance, reproducible reporting and KPI design.
+- **Python & software development:** automation, APIs, FastAPI, testing, modular architecture and workflow orchestration.
+- **Energy sector:** electricity consumption and demand, tariffs, distributed generation, ANEEL public data and regulatory intelligence.
+- **Engineering practices:** Git/GitHub, GitHub Actions, Docker, automated testing, code quality and security checks.
+
+## Featured portfolio
+
+Four complementary projects demonstrate an end-to-end workflow: acquiring public data, preparing it, analyzing it statistically, and building evidence-aware applications.
+
+| Project | What it demonstrates |
+|---|---|
+| [GridFlow — Energy Data Platform](https://github.com/nasc5/gridflow-aneel-data-platform) | ANEEL data ingestion, normalization, validation, provenance, historical aggregation and territorial analytics. |
+| [SolarScope — Statistical Modeling](https://github.com/nasc5/solarscope-statistical-modeling) | Forecasting, temporal validation, model comparison, uncertainty quantification and empirical profiling of distributed generation. |
+| [RegulaDocs — Regulatory Document Intelligence](https://github.com/nasc5/reguladocs-document-intelligence) | PDF processing, evidence retrieval, hybrid ranking, citation evaluation and document traceability. |
+| [EnergiaAssist — Python Agents](https://github.com/nasc5/energiaassist-python-agents) | Tool-using agent architecture, orchestration, deterministic evaluation, evidence fidelity and safety testing. |
+
+### Evidence and reproducibility
+
+- [GridFlow real-data baseline — December 2026](https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/docs/real-data-baseline-2026-12.md)
+- [GridFlow persistent municipality-month history](https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/data/history/aneel_municipality_snapshots.csv)
+- [Project master context and engineering history](https://github.com/nasc5/energiaassist-python-agents/blob/main/PROJECT_MASTER_CONTEXT.md)
+
+The repositories document data sources, assumptions, validation procedures and methodological limitations. Synthetic fixtures are identified as synthetic; they are not presented as empirical evidence. Predictive performance is reported only when a valid real-data evaluation design and sufficient history are available.
 
 ## Technology
 
 **Languages:** Python · R · SQL · JavaScript  
-**Data & analytics:** Pandas · NumPy · scikit-learn · Power BI · Excel  
-**Backend & web:** FastAPI · Streamlit · HTML · CSS  
-**Databases & cloud:** PostgreSQL · MySQL · SQL Server · SQLite · AWS  
-**Workflow:** Git · GitHub Actions · Docker
+**Analytics:** pandas · NumPy · scikit-learn · Excel · Power BI  
+**Backend:** FastAPI · REST APIs · Streamlit  
+**Databases:** PostgreSQL · SQLite · MySQL · SQL Server  
+**Engineering:** Git · GitHub Actions · Docker · pytest · Ruff · CodeQL
 
-## Selected projects
+## Academic work
 
-| Project | Focus |
-|---|---|
-| [RegulaDocs](https://github.com/nasc5/reguladocs-document-intelligence) | Document processing, APIs and information extraction |
-| [GridFlow](https://github.com/nasc5/gridflow-aneel-data-platform) | Energy data engineering and ANEEL data pipelines |
-| [SolarScope](https://github.com/nasc5/solarscope-statistical-modeling) | Statistical modeling and analytical validation |
-| [EnergiaAssist](https://github.com/nasc5/energiaassist-python-agents) | Python agents, tools and API integrations |
-| [Academic Statistics](https://github.com/nasc5/Analises_Estatisticas) | Statistical methods and academic research |
-
-## Background
-
-- B.Sc. in Statistics — Universidade Federal da Paraíba (UFPB).
-- Experience in energy-sector analytics, operational automation, data architecture and statistical consulting.
-- Research experience in public-interest data and applied statistical methods.
+[Bachelor's degree in Statistics — Universidade Federal da Paraíba (UFPB)](https://www.ufpb.br/)  
+[Academic Statistics portfolio](https://github.com/nasc5/Analises_Estatisticas)
 
 ## Contact
 
@@ -43,4 +51,4 @@ I am a Statistician with experience turning complex data into reliable analysis,
 
 ---
 
-*This profile summarizes my areas of study and practical work. Each repository documents its own scope, data provenance, validation status and limitations.*
+*This portfolio is an evolving record of practical work. Each repository distinguishes implemented functionality, automated validation, empirical evidence and remaining limitations.*
