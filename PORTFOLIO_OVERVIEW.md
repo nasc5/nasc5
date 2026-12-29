@@ -1,96 +1,88 @@
-# Portfolio — Teresa Nascimento
+# Projetos e trabalhos
 
-## Positioning
+Este documento reúne os projetos que mantenho no GitHub e explica o que foi desenvolvido em cada um. A proposta é facilitar a consulta ao código, às decisões metodológicas e aos resultados disponíveis.
 
-Statistician with applied experience in energy-sector analytics, statistical modeling, Python automation and data workflows. The portfolio is organized around four complementary engineering and analytical capabilities.
+## GridFlow: dados de geração distribuída
 
-## Project map
+Repositório: https://github.com/nasc5/gridflow-aneel-data-platform
 
-### 1. GridFlow — Data engineering and energy analytics
-Repository: https://github.com/nasc5/gridflow-aneel-data-platform
+Demonstração: https://nasc5.github.io/gridflow-aneel-data-platform/
 
-**Live static demo:** https://nasc5.github.io/gridflow-aneel-data-platform/
+O GridFlow automatiza a coleta de dados públicos de micro e minigeração distribuída disponibilizados pela ANEEL. O fluxo identifica o recurso no catálogo, faz o download, normaliza os campos e verifica a estrutura dos dados antes de gerar os arquivos utilizados nas análises.
 
-**Problem:** public distributed-generation datasets are large, heterogeneous and require reliable ingestion, validation and provenance before analysis.
+O projeto também mantém um histórico agregado por município e mês. Esse arquivo guarda a quantidade de projetos e a potência instalada, além das informações necessárias para identificar a origem de cada coleta. Não são armazenados identificadores de projetos nem dados pessoais nesse histórico.
 
-**Demonstrated capabilities**
-- Automated ingestion of public ANEEL MMGD data.
-- Source manifests, SHA-256 fingerprints and reproducible transformations.
-- Privacy-conscious municipality-month aggregate history.
-- Territorial concentration and spatial statistical analysis.
-- Automated pipeline execution and testable data preparation.
+**O que já está documentado:**
+- Coleta automatizada da base pública da ANEEL.
+- Validação de estrutura e registro de checksum SHA-256.
+- Consolidação de indicadores por estado e município.
+- Histórico mensal agregado.
+- Análises de concentração territorial e ferramentas exploratórias de econometria espacial e de painel.
 
-**Evidence**
-- Real-data baseline: https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/docs/real-data-baseline-2026-12.md
-- Aggregate history: https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/data/history/aneel_municipality_snapshots.csv
+**Limite dos dados:** o mês informado pela ANEEL é a referência do snapshot. Ele não corresponde necessariamente à data de conexão do sistema. Potência instalada também não deve ser interpretada como geração efetiva ou consumo de energia.
 
-**Important boundary:** the source is a monthly snapshot. Its reference month is not the original connection date, and installed capacity is not actual generation or consumption.
+Relatório com a última fotografia analisada: https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/docs/real-data-baseline-2026-12.md
 
-### 2. SolarScope — Statistical modeling and validation
-Repository: https://github.com/nasc5/solarscope-statistical-modeling
+## SolarScope: modelagem estatística
 
-**Live static demo:** https://nasc5.github.io/solarscope-statistical-modeling/
+Repositório: https://github.com/nasc5/solarscope-statistical-modeling
 
-**Problem:** energy datasets require time-aware validation, transparent baselines and uncertainty assessment to avoid misleading model comparisons.
+Demonstração: https://nasc5.github.io/solarscope-statistical-modeling/
 
-**Demonstrated capabilities**
-- Forecasting baselines and statistical models.
-- Rolling-origin temporal validation.
-- Paired model comparison and uncertainty procedures.
-- Residual diagnostics and stability summaries.
-- Empirical profiling of the latest ANEEL snapshot.
+O SolarScope reúne procedimentos para preparar dados, ajustar modelos e comparar previsões em séries relacionadas à geração distribuída. A avaliação considera cortes cronológicos, baselines e métricas de erro. Há também rotinas para análise de resíduos, comparação pareada e construção de intervalos de previsão.
 
-**Important boundary:** the persistent historical series currently does not contain the 39 distinct monthly observations required by the configured train/horizon/test design. The project therefore does not claim a validated temporal forecast from that history.
+A validação temporal depende da quantidade e da continuidade dos snapshots disponíveis. O desenho configurado exige 39 meses distintos: 24 meses para o treinamento inicial, 12 meses de horizonte e 3 meses de teste. O histórico real atualmente disponível não atende a esse requisito. Por isso, o perfil empírico transversal pode ser calculado, mas não há base para afirmar que uma previsão temporal foi validada com esses dados.
 
-### 3. RegulaDocs — Document intelligence and evidence retrieval
-Repository: https://github.com/nasc5/reguladocs-document-intelligence
+## RegulaDocs: documentos regulatórios
 
-**Live static demo:** https://nasc5.github.io/reguladocs-document-intelligence/
+Repositório: https://github.com/nasc5/reguladocs-document-intelligence
 
-**Problem:** regulatory analysis requires document-level traceability, page-aware evidence and explicit treatment of uncertainty and conflicting versions.
+Demonstração: https://nasc5.github.io/reguladocs-document-intelligence/
 
-**Demonstrated capabilities**
-- PDF extraction, chunking and document fingerprinting.
-- Lexical/BM25 and hybrid ranking experiments.
-- Retrieval metrics: Precision@k, Recall@k, MRR, MAP@k and nDCG@k.
-- Citation and evidence-lineage evaluation.
-- Adversarial prompt-injection test protocols.
+O RegulaDocs recebe documentos PDF, extrai o texto por página, divide o conteúdo em trechos e permite localizar passagens relacionadas a uma consulta. Os resultados mantêm referência ao documento e à página de origem.
 
-**Important boundary:** ranking and lexical heuristics do not prove semantic entailment, legal validity or document authority. Human review remains necessary.
+O repositório inclui avaliação de recuperação lexical e BM25, comparação de rankings e medidas como Precision@k, Recall@k, MRR, MAP@k e nDCG@k. Também há protocolos para consultas sem resposta, documentos conflitantes e tentativas de prompt injection.
 
-### 4. EnergiaAssist — Python agents, APIs and evaluation
-Repository: https://github.com/nasc5/energiaassist-python-agents
+As métricas de recuperação avaliam se os trechos relevantes foram encontrados. Elas não comprovam, por si só, que uma resposta está semanticamente correta, que o documento é juridicamente válido ou que sua versão é a aplicável. Essas verificações exigem análise documental e revisão humana.
 
-**Live static demo:** https://nasc5.github.io/energiaassist-python-agents/
+## EnergiaAssist: API e ferramentas para consultas de energia
 
-**Problem:** assistants that use tools need bounded orchestration, evidence-aware behavior and measurable safety properties.
+Repositório: https://github.com/nasc5/energiaassist-python-agents
 
-**Demonstrated capabilities**
-- FastAPI application and local deterministic tools.
-- Sequential agent orchestration and validated handoffs.
-- Offline evaluation of status, abstention, errors, latency and robustness.
-- Evidence fidelity, provenance and claim-adjudication utilities.
-- Red-team fixtures and security-oriented regression tests.
+Demonstração: https://nasc5.github.io/energiaassist-python-agents/
 
-**Important boundary:** deterministic and synthetic benchmarks do not establish real-world LLM quality or production safety. External model/API integrations are optional and are not required for the offline evaluation suite.
+O EnergiaAssist é uma aplicação FastAPI que organiza consultas do setor elétrico por meio de ferramentas locais e determinísticas. O projeto inclui histórico de sessão, orquestração sequencial, integração opcional com modelo compatível com a API da OpenAI e processamento assíncrono de eventos por uma outbox.
 
-## Demonstration deployment
+Também foram desenvolvidas rotinas de avaliação offline para verificar abstenção, presença de termos, alegações proibidas, rastreabilidade de evidências e consistência entre avaliações humanas. Os casos de teste são sintéticos e não representam uma avaliação de desempenho em produção.
 
-The four live links above are free static GitHub Pages demonstrations. They showcase browser-side interactions and selected project evidence; they do not represent hosted FastAPI backends, databases, workers or production services. No paid hosting, API or cloud infrastructure is required for these static pages.
+A entrega de eventos é do tipo at-least-once. Portanto, uma repetição pode ocorrer em determinadas falhas entre o envio ao provedor e o registro local da confirmação. O sistema não deve ser descrito como exactly-once.
 
-## Engineering and quality practices
+## Trabalhos acadêmicos
 
-Across the repositories, the work emphasizes:
-- Automated tests and continuous integration.
-- Ruff linting, security/dependency checks and CodeQL where configured.
-- Reproducible inputs, explicit seeds and versioned protocols.
-- Source provenance and clear separation of real data from synthetic fixtures.
-- Documented assumptions, limitations and human-review requirements.
-- No mandatory paid API, cloud service or managed infrastructure.
+### Análises Estatísticas
 
-## How to review this portfolio
+https://github.com/nasc5/Analises_Estatisticas
 
-1. Start with each repository README for installation and architecture.
-2. Review the linked evidence and validation documents.
-3. Inspect the automated test and quality/security workflows in GitHub Actions.
-4. Read each project's scientific/validation protocol before interpreting metrics.
+Reúne trabalhos da graduação em Estatística na UFPB. Entre eles estão um estudo multivariado sobre equipes da NFL na temporada de 2007 e uma comparação de métodos de imputação aplicados a dados de nascidos vivos do DATASUS.
+
+### Raspagem de PDF
+
+https://github.com/nasc5/Raspagem_PDF
+
+Notebook para extrair texto de arquivos PDF, localizar palavras-chave e organizar os resultados em Excel.
+
+### Análise 1
+
+https://github.com/nasc5/Analise-1
+
+Repositório mantido no perfil. A descrição será ampliada depois da revisão dos arquivos que compõem o estudo.
+
+## Ferramentas utilizadas
+
+Python, R, SQL, pandas, NumPy, scikit-learn, FastAPI, SQLite, PostgreSQL, Docker, GitHub Actions, pytest, Ruff e CodeQL.
+
+## Como consultar os projetos
+
+Cada repositório contém instruções próprias de instalação e execução. Os documentos de validação explicam quais bases foram utilizadas, como os indicadores foram calculados e quais conclusões podem ser sustentadas pelos dados disponíveis.
+
+As demonstrações publicadas no GitHub Pages executam recursos no navegador. Elas não correspondem à hospedagem contínua das APIs, bancos de dados ou workers.
