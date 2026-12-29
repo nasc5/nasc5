@@ -12,6 +12,10 @@ I build reproducible data products and statistical solutions that transform comp
 - **Energy sector:** electricity consumption and demand, tariffs, distributed generation, ANEEL public data and regulatory intelligence.
 - **Engineering practices:** Git/GitHub, GitHub Actions, Docker, automated testing, code quality and security checks.
 
+## Target opportunities
+
+This portfolio is organized to demonstrate relevant evidence for four role families: Python/TypeScript full-stack development, Python programming and ETL automation, statistical modeling, and Python/FastAPI development. The detailed requirement-to-evidence map and transparent gaps are documented in the [target-role alignment matrix](https://github.com/nasc5/nasc5/blob/main/PORTFOLIO_OVERVIEW.md#target-role-alignment).
+
 ## Featured portfolio
 
 Four complementary projects demonstrate an end-to-end workflow: acquiring public data, preparing it, analyzing it statistically, and building evidence-aware applications.
