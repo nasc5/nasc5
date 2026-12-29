@@ -83,6 +83,22 @@ Across the repositories, the work emphasizes:
 3. Inspect the automated test and quality/security workflows in GitHub Actions.
 4. Read each project's scientific/validation protocol before interpreting metrics.
 
-## Application alignment
+## Target-role alignment
 
-This portfolio can support applications involving statistics, data analytics, data engineering, Python automation, machine learning and energy-sector intelligence. The final mapping to specific job descriptions should be based on the actual requirements of each vacancy; no employer-specific fit or skill requirement should be inferred without the vacancy text.
+The portfolio is intentionally positioned for four role families identified in the vacancy review of 27 December 2026. Vacancy availability and requirements can change; verify the original listing before applying.
+
+| Target opportunity | Primary evidence to present | Supporting projects | Main gaps to address honestly |
+|---|---|---|---|
+| **Full Stack Developer — Python/TypeScript (Ártemis Perícia Médica)** | FastAPI application, API design, Python services, document-processing and automation workflows. | [EnergiaAssist](https://github.com/nasc5/energiaassist-python-agents), [RegulaDocs](https://github.com/nasc5/reguladocs-document-intelligence) | The repositories demonstrate Python/API and document-intelligence work; they do not by themselves prove production TypeScript proficiency, polished frontend delivery, PostgreSQL operations, Docker deployment or production AI-provider integration. |
+| **Programmer — Artificiall** | Python automation, ETL/data pipelines, API integration, Git-based reproducibility and scheduled workflows. | [GridFlow](https://github.com/nasc5/gridflow-aneel-data-platform), [EnergiaAssist](https://github.com/nasc5/energiaassist-python-agents) | AWS and advanced SQL should be evidenced separately if claimed. The current projects use GitHub-hosted workflows and do not establish production AWS experience. |
+| **Statistical Modeling Analyst — Projectiva Holding** | Statistical degree, statistical modeling, clustering, inference, validation, uncertainty and reproducible analytical workflows. | [SolarScope](https://github.com/nasc5/solarscope-statistical-modeling), [Academic Statistics](https://github.com/nasc5/Analises_Estatisticas) | Current public energy history is not yet long enough for the configured temporal backtest. Propensity, churn, LTV, recommendation and A/B testing should not be claimed as completed business use cases unless additional evidence is added. |
+| **Python Developer — Chronos Cap** | Python, FastAPI, API-oriented application architecture, orchestration, automated testing and agent/tool integration. | [EnergiaAssist](https://github.com/nasc5/energiaassist-python-agents), [RegulaDocs](https://github.com/nasc5/reguladocs-document-intelligence) | The portfolio does not independently verify the vacancy's two-year professional Python threshold or production-scale AI-agent delivery. Those must be supported by employment history and a clear live/demo workflow. |
+
+### Recommended presentation order by application
+
+- **Ártemis:** lead with EnergiaAssist's FastAPI/API architecture, then RegulaDocs' PDF extraction and traceable document workflow; use GridFlow as an ETL/automation case study.
+- **Artificiall:** lead with GridFlow's automated ANEEL ingestion and data-quality pipeline, then EnergiaAssist's APIs and deterministic tool orchestration.
+- **Projectiva:** lead with SolarScope's statistical methodology, model validation and uncertainty analysis; complement with academic work in survival analysis, clustering and statistical inference.
+- **Chronos Cap:** lead with EnergiaAssist's Python/FastAPI services, orchestration and tests; use RegulaDocs to demonstrate document automation and retrieval.
+
+**Positioning rule:** describe these as portfolio evidence of relevant skills, not as proof that every vacancy requirement is already met. In particular, do not claim AWS production, advanced TypeScript, production LLM integrations, or business churn/LTV/A-B deployments without concrete repository or professional evidence.
