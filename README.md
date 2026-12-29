@@ -1,63 +1,49 @@
 # Teresa Nascimento
 
-**Statistician | Data Analytics & Engineering | Statistical Modeling | Python Automation | Energy Analytics**
+**Estatística | Análise de dados | Modelagem estatística | Python | Setor elétrico**
 
-I build reproducible data products and statistical solutions that transform complex datasets into reliable evidence for decision-making. My work combines a degree in Statistics from the Federal University of Paraíba (UFPB), applied statistical analysis, Python automation, data engineering and experience with the Brazilian electricity sector.
+Sou formada em Estatística pela Universidade Federal da Paraíba (UFPB). Trabalho com análise de dados e estudos relacionados ao setor elétrico, com interesse em modelagem estatística, automação e desenvolvimento de ferramentas para organizar e interpretar bases de dados.
 
-## Core competencies
+Neste GitHub reúno projetos acadêmicos e aplicações que venho desenvolvendo em Python e R. Procuro deixar registrados os dados utilizados, as etapas de tratamento, os métodos escolhidos e os limites de cada análise. Quando um resultado depende de uma base real ou de uma validação específica, isso é indicado na documentação.
 
-- **Statistics & machine learning:** exploratory analysis, statistical inference, regression, classification, clustering, survival analysis, forecasting, model comparison and uncertainty assessment.
-- **Data engineering & analytics:** ETL pipelines, data quality, SQL, relational databases, data provenance, reproducible reporting and KPI design.
-- **Python & software development:** automation, APIs, FastAPI, testing, modular architecture and workflow orchestration.
-- **Energy sector:** electricity consumption and demand, tariffs, distributed generation, ANEEL public data and regulatory intelligence.
-- **Engineering practices:** Git/GitHub, GitHub Actions, Docker, automated testing, code quality and security checks.
+## Projetos
 
-## Featured portfolio
-
-Four complementary projects demonstrate an end-to-end workflow: acquiring public data, preparing it, analyzing it statistically, and building evidence-aware applications.
-
-| Project | What it demonstrates |
+| Projeto | Descrição |
 |---|---|
-| [GridFlow — Energy Data Platform](https://github.com/nasc5/gridflow-aneel-data-platform) | ANEEL data ingestion, normalization, validation, provenance, historical aggregation and territorial analytics. |
-| [SolarScope — Statistical Modeling](https://github.com/nasc5/solarscope-statistical-modeling) | Forecasting, temporal validation, model comparison, uncertainty quantification and empirical profiling of distributed generation. |
-| [RegulaDocs — Regulatory Document Intelligence](https://github.com/nasc5/reguladocs-document-intelligence) | PDF processing, evidence retrieval, hybrid ranking, citation evaluation and document traceability. |
-| [EnergiaAssist — Python Agents](https://github.com/nasc5/energiaassist-python-agents) | Tool-using agent architecture, orchestration, deterministic evaluation, evidence fidelity and safety testing. |
+| [GridFlow](https://github.com/nasc5/gridflow-aneel-data-platform) | Coleta e tratamento de dados públicos de geração distribuída da ANEEL. Inclui validação, registro de proveniência, histórico agregado por município e análises territoriais. |
+| [SolarScope](https://github.com/nasc5/solarscope-statistical-modeling) | Estudos de modelagem estatística com dados de energia. Reúne preparação de dados, comparação de modelos, validação temporal e análise de incerteza. |
+| [RegulaDocs](https://github.com/nasc5/reguladocs-document-intelligence) | Aplicação para extração e busca em documentos regulatórios, com recuperação de trechos e referências às páginas de origem. |
+| [EnergiaAssist](https://github.com/nasc5/energiaassist-python-agents) | API em FastAPI com ferramentas locais para consultas do setor elétrico, orquestração de tarefas e avaliação offline. |
+| [Análises Estatísticas](https://github.com/nasc5/Analises_Estatisticas) | Trabalhos desenvolvidos durante a graduação, com análise multivariada e métodos de imputação em R. |
+| [Raspagem de PDF](https://github.com/nasc5/Raspagem_PDF) | Notebook para extração de texto de arquivos PDF, busca por termos e organização dos resultados em planilhas. |
+| [Análise 1](https://github.com/nasc5/Analise-1) | Repositório mantido no perfil. A descrição do estudo será completada após a revisão do conteúdo. |
 
-### Live demonstrations — GitHub Pages
+## Demonstrações
 
-- [GridFlow — ANEEL data observatory](https://nasc5.github.io/gridflow-aneel-data-platform/)
-- [SolarScope — statistical modeling lab](https://nasc5.github.io/solarscope-statistical-modeling/)
-- [RegulaDocs — document intelligence demo](https://nasc5.github.io/reguladocs-document-intelligence/)
-- [EnergiaAssist — interactive energy assistant demo](https://nasc5.github.io/energiaassist-python-agents/)
+As páginas abaixo permitem conhecer algumas funcionalidades pelo navegador. São demonstrações estáticas e não hospedam as APIs, bancos de dados ou workers dos projetos.
 
-These are free static demonstrations. They do not imply that the projects' FastAPI backends, databases or workers are hosted as production services.
+- [GridFlow](https://nasc5.github.io/gridflow-aneel-data-platform/)
+- [SolarScope](https://nasc5.github.io/solarscope-statistical-modeling/)
+- [RegulaDocs](https://nasc5.github.io/reguladocs-document-intelligence/)
+- [EnergiaAssist](https://nasc5.github.io/energiaassist-python-agents/)
 
-### Evidence and reproducibility
+## Formação e ferramentas
 
-- [GridFlow real-data baseline — December 2026](https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/docs/real-data-baseline-2026-12.md)
-- [GridFlow persistent municipality-month history](https://github.com/nasc5/gridflow-aneel-data-platform/blob/main/data/history/aneel_municipality_snapshots.csv)
-- [Project master context and engineering history](https://github.com/nasc5/energiaassist-python-agents/blob/main/PROJECT_MASTER_CONTEXT.md)
+**Formação:** Bacharelado em Estatística, Universidade Federal da Paraíba (UFPB).
 
-The repositories document data sources, assumptions, validation procedures and methodological limitations. Synthetic fixtures are identified as synthetic; they are not presented as empirical evidence. Predictive performance is reported only when a valid real-data evaluation design and sufficient history are available.
+**Linguagens:** R, Python e SQL.
 
-## Technology
+**Análise de dados:** pandas, NumPy, scikit-learn, Excel e Power BI.
 
-**Languages:** Python · R · SQL · JavaScript  
-**Analytics:** pandas · NumPy · scikit-learn · Excel · Power BI  
-**Backend:** FastAPI · REST APIs · Streamlit  
-**Databases:** PostgreSQL · SQLite · MySQL · SQL Server  
-**Engineering:** Git · GitHub Actions · Docker · pytest · Ruff · CodeQL
+**Desenvolvimento:** FastAPI, APIs REST, SQLite, PostgreSQL, Git, GitHub Actions, Docker e pytest.
 
-## Academic work
+**Temas de estudo e aplicação:** análise exploratória, inferência, regressão, classificação, agrupamento, análise de sobrevivência, validação de modelos, demanda e consumo de energia, geração distribuída e regulação do setor elétrico.
 
-[Bachelor's degree in Statistics — Universidade Federal da Paraíba (UFPB)](https://www.ufpb.br/)  
-[Academic Statistics portfolio](https://github.com/nasc5/Analises_Estatisticas)
+## Documentação e resultados
 
-## Contact
+Os READMEs de cada repositório apresentam o objetivo, os procedimentos de execução e as principais decisões técnicas. Também registro as limitações dos dados e dos métodos utilizados. Dados sintéticos de teste são identificados como tais e não são apresentados como resultados empíricos.
+
+## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/ttbn27)
 - [GitHub](https://github.com/nasc5)
-
----
-
-*This portfolio is an evolving record of practical work. Each repository distinguishes implemented functionality, automated validation, empirical evidence and remaining limitations.*
